@@ -1,0 +1,68 @@
+{
+  "_defaults": {
+    "ckpt": "DreamShaperXL_Lightning-SFW.safetensors",
+    "width": 1024,
+    "height": 1024,
+    "steps": 6,
+    "cfg": 2.0,
+    "sampler": "dpmpp_sde",
+    "scheduler": "karras",
+    "transparent": false,
+    "negative": "text, letters, words, numbers, watermark, signature, blurry, jpeg artifacts, lowres, deformed, cropped"
+  },
+  "icon": {
+    "note": "single item/prop/currency/booster icon, transparent",
+    "template": "game icon of {subject}, single object, centered, bold clean outline, cel shading, vibrant colors, simple readable shapes, {style}, plain white background",
+    "negative": "multiple objects, scenery, frame, border, cast shadow, logo",
+    "transparent": true
+  },
+  "ui-element": {
+    "note": "decorative UI piece (ribbon, badge, frame) - prefer SVG for anything 9-sliced or tinted",
+    "template": "{subject}, mobile game UI element, front view, flat orthographic, clean shapes, glossy, {style}, plain white background",
+    "negative": "perspective, scenery, hands, people, cast shadow",
+    "transparent": true
+  },
+  "character": {
+    "note": "mascot / character, full body, transparent, portrait canvas",
+    "template": "{subject}, cute game mascot character, full body, centered, expressive, clean outline, {style}, plain white background",
+    "negative": "multiple characters, scenery, cropped limbs, extra fingers, cast shadow",
+    "width": 832,
+    "height": 1216,
+    "transparent": true
+  },
+  "background": {
+    "note": "full-screen portrait background, opaque",
+    "template": "{subject}, mobile game background, no characters, uncluttered center, {style}",
+    "negative": "characters, people, ui, buttons",
+    "width": 768,
+    "height": 1344
+  },
+  "app-icon": {
+    "note": "square full-bleed artwork; OS applies the corner mask - never draw rounded corners",
+    "template": "{subject}, mobile app icon artwork, one bold simple centered motif, full-bleed colorful background, high contrast, reads at small size, {style}",
+    "negative": "rounded corners, border, frame, multiple objects, tiny details, photo"
+  },
+  "logo-mark": {
+    "note": "symbol concepts for a logo; flat for vectorizing - wordmark text is added later with a real font",
+    "template": "{subject}, logo symbol, flat vector style, simple bold geometric shapes, minimal, two or three flat colors, centered, plain white background",
+    "negative": "gradient, shading, texture, photo, 3d, mockup, multiple logos"
+  },
+  "marketing": {
+    "note": "landscape key art / store feature art base (add text later in compositing)",
+    "template": "{subject}, vibrant mobile game key art, dynamic composition, eye-catching, {style}",
+    "negative": "ui, buttons, interface",
+    "width": 1344,
+    "height": 768
+  },
+  "marketing-portrait": {
+    "note": "portrait key art / story / vertical ad base",
+    "template": "{subject}, vibrant mobile game key art, dynamic vertical composition, eye-catching, {style}",
+    "negative": "ui, buttons, interface",
+    "width": 768,
+    "height": 1344
+  },
+  "concept": {
+    "note": "fast exploration; pair with --n 6+ and a contact sheet",
+    "template": "{subject}, game concept art, clear shapes, color exploration, {style}"
+  }
+}

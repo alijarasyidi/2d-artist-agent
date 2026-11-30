@@ -1,0 +1,11 @@
+{
+  "style": "describe the project's rendering style in 10-20 words",
+  "negative": "",
+  "presets": {
+    "example-icon": {
+      "extends": "icon",
+      "note": "what this preset is for",
+      "template": "game icon of {subject}, ..., {style}, plain white background"
+    }
+  }
+}
