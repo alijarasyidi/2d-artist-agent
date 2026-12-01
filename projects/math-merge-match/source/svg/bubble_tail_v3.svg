@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Equation bubble TAIL V3 - thin comic spike to match bubble_body_v3. Points DOWN by default;
+       engine flips/rotates. Thin proportions per the reference (~0.8 base/length ratio). -->
+  <path d="M64 24 H192 L128 184 Z" fill="#FFFFFF" stroke="#14182B" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M158 48 L128 148 L104 48" fill="none" stroke="#14182B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

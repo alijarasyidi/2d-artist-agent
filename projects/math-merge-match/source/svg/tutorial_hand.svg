@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Tutorial hand v9 - notch restructured per pixel-inspection: the finger edge dips through a
+       rounded U into the FIST'S FLAT TOP, and the thumb rises as a separate upright lobe from it
+       (no more V-wedge between finger and thumb). Thumb is a narrow lobe with base taper. -->
+  <defs>
+    <linearGradient id="hand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E7EAF6"/>
+    </linearGradient>
+  </defs>
+  <path d="M452 188
+           C 396 178, 312 172, 238 178
+           C 216 181, 198 189, 184 197
+           C 176 201, 170 205, 162 206
+           C 150 207, 140 206, 132 204
+           C 127 196, 125 186, 125 174
+           C 125 156, 127 142, 131 132
+           C 122 124, 112 124, 105 132
+           C 98 140, 96 156, 98 172
+           C 100 188, 102 202, 103 218
+           C 100 244, 98 276, 104 308
+           C 110 344, 128 376, 154 392
+           C 162 402, 172 412, 188 412
+           C 204 412, 214 404, 218 394
+           C 224 402, 236 408, 250 408
+           C 264 408, 274 400, 276 388
+           C 280 352, 276 318, 282 294
+           C 286 284, 296 280, 312 278
+           C 360 272, 412 270, 452 266
+           C 474 262, 474 196, 452 188 Z"
+        fill="url(#hand)" stroke="#9AA6E6" stroke-width="12" stroke-linejoin="round"/>
+  <!-- seam line: folded-fingers lobe -->
+  <path d="M140 236 C 132 276, 136 322, 148 370" fill="none" stroke="#7C8BD6" stroke-width="8" stroke-linecap="round"/>
+  <!-- gloss dot on the thumb -->
+  <circle cx="111" cy="150" r="11" fill="#FFFFFF" opacity="0.95"/>
+  <!-- soft finger highlight -->
+  <rect x="256" y="192" width="130" height="22" rx="11" fill="#FFFFFF" opacity="0.8"/>
+</svg>

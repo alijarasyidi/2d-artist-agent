@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 280">
+  <!-- WIN ribbon header (baked colors): gently curved green banner with folded tails,
+       darker green outline, top gloss. Title text ("Level Complete!") is TMP, drawn over
+       the band by the engine. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FD24A"/>
+      <stop offset="1" stop-color="#4CAF2E"/>
+    </linearGradient>
+    <linearGradient id="foldL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#256B22"/>
+      <stop offset="1" stop-color="#3F9C38"/>
+    </linearGradient>
+    <linearGradient id="foldR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3F9C38"/>
+      <stop offset="1" stop-color="#256B22"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- tails: gradient folds (dark at the outer edge, lighter toward the band) with V-notch -->
+  <path d="M52 96 L150 78 L150 196 L52 218 L96 158 Z" fill="url(#foldL)" stroke="#2E7D2A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M972 96 L874 78 L874 196 L972 218 L928 158 Z" fill="url(#foldR)" stroke="#2E7D2A" stroke-width="8" stroke-linejoin="round"/>
+  <!-- main band, slightly curved -->
+  <path d="M140 46 Q512 86 884 46 L884 178 Q512 218 140 178 Z"
+        fill="url(#band)" stroke="#2E7D2A" stroke-width="10" stroke-linejoin="round"/>
+  <!-- fold shadows where tails meet the band -->
+  <path d="M140 46 L140 178 L164 152 L164 74 Z" fill="#2E7D2A" opacity="0.65"/>
+  <path d="M884 46 L884 178 L860 152 L860 74 Z" fill="#2E7D2A" opacity="0.65"/>
+</svg>

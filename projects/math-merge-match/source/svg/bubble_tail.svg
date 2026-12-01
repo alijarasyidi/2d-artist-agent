@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 200">
+  <!-- Equation bubble TAIL, separate sprite so the engine can place / flip / rotate it at any edge.
+       Near-white tintable like the body. Points DOWN by default. -->
+  <path d="M36 20 H220 L128 178 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
+</svg>

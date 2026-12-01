@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Operation marker MULTIPLY, style B: white mini-tile badge + navy times -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E4E4"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="50" width="448" height="430" rx="104" fill="#8C8C8C"/>
+  <rect x="32" y="32" width="448" height="430" rx="104" fill="url(#body)"/>
+  <path d="M192 192 L320 320 M320 192 L192 320" stroke="#14182B" stroke-width="86" stroke-linecap="round"/>
+</svg>

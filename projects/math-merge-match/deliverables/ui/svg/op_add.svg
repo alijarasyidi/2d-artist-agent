@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Operation marker ADD: transparent background, glyph only.
+       Navy = tile-text color, so it reads on every operation tint like the number does. -->
+  <path d="M256 146 V366 M146 256 H366" fill="none" stroke="#14182B" stroke-width="96" stroke-linecap="round"/>
+</svg>

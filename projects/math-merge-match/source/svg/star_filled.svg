@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Star FILLED: gold, warm outline, arm-aligned gloss on the upper-left point.
+       Geometry: 5-point star R=230 r=110, verified point-symmetric about x=256. -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE07A"/>
+      <stop offset="1" stop-color="#F8B82A"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 41 L321 182 L475 200 L361 305 L391 457 L256 381 L121 457 L151 305 L37 200 L191 182 Z"
+        fill="url(#gold)" stroke="#B86A10" stroke-width="22" stroke-linejoin="round"/>
+  <rect x="105" y="210" width="90" height="30" rx="15" transform="rotate(-16 150 225)" fill="#FFFFFF" opacity="0.75"/>
+</svg>

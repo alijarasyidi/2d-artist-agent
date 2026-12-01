@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Win / fail PANEL BASE (tintable). Multiply-tint cream #FBF0DC for the style-sheet look.
+       9-slice borders at this export size: L/R/T = 78, B = 96. Ribbon, stars and copy are
+       separate elements drawn by the engine on top. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E4E4"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="34" width="480" height="462" rx="56" fill="#8C8C8C"/>
+  <rect x="16" y="16" width="480" height="462" rx="56" fill="url(#body)"/>
+</svg>

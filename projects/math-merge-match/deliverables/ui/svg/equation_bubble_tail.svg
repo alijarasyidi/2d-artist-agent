@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Equation bubble TAIL V4 - hooked tail pointing down-left, matching bubble_full_v4.
+       Engine positions / flips / rotates it at any bubble edge. -->
+  <path d="M96 16 H208 C202 76 170 150 48 216 C92 140 108 70 112 16 Z"
+        fill="#F8F8F8" stroke="#14182B" stroke-width="14" stroke-linejoin="round"/>
+</svg>

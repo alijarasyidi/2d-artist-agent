@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Equation bubble FULL V4 - styled after chat-bubble-ref2.jpg: flat near-white fill,
+       single near-black outline (~3% width), small corner radius, hooked tail at bottom-LEFT.
+       Tail joins the bottom edge tangentially (no kink) and tapers to a clean cusp tip. -->
+  <path d="M128 120 H896 A40 40 0 0 1 936 160 V730 A40 40 0 0 1 896 770 H360
+           C330 776 318 846 196 888
+           C204 824 282 772 252 770
+           H128 A40 40 0 0 1 88 730 V160 A40 40 0 0 1 128 120 Z"
+        fill="#F8F8F8" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+</svg>

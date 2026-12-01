@@ -25,6 +25,8 @@ Run tools from the repo root with the agent venv: `.venv/Scripts/python tools/<t
 3. **Explore.** Make 4–8 cheap options (seeds or prompt variants, or SVG variants). Build a contact sheet and
    look at it yourself. Show the user the best 2–4, each with a one-line reason.
 4. **Refine.** Iterate on the chosen option: fixed seed plus prompt tweaks, img2img (`--init`), or SVG edits.
+   **Polish by default:** for finished, non-tintable art, build the structure in SVG, then run an img2img polish
+   pass (denoise ~0.5) so it looks painted, not flat. See `knowledge/polish-pass.md`.
 5. **Finish.** Trim or fit, export sizes, compress, then QA against `knowledge/review.md`.
    Deliver to `projects/<name>/deliverables/<category>/` with a preview sheet and a short spec note.
 6. **Record.** Append what worked or failed to `memory/learnings.md`, and the user's taste or feedback
@@ -60,6 +62,7 @@ Run tools from the repo root with the agent venv: `.venv/Scripts/python tools/<t
 | `knowledge/setup.md` | check_env failed, new machine, installing models, nodes or apps |
 | `knowledge/comfyui.md` | any ComfyUI generation: `comfy.py` usage, presets, settings, img2img, troubleshooting |
 | `knowledge/prompting.md` | writing prompts, getting consistency across a set |
+| `knowledge/polish-pass.md` | finishing any logo, key art, glossy icon or decorative art: SVG structure + img2img paint |
 | `knowledge/vector-ui.md` | building UI primitives or logos in SVG, tint and 9-slice rules |
 | `knowledge/post-processing.md` | trimming, export sizes, pngquant, ffmpeg recipes |
 | `knowledge/review.md` | before showing or delivering anything |

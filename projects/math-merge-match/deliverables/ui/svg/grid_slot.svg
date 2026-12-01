@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Grid slot V1 "inset socket" - revised color: matches the board frame indigo family
+       (style sheet cells ~#4D4F9E, frame ~#4F56A0; our frame band #6670EA), muted so the
+       number tiles stay dominant. Concave shading: darker top, slight lift at bottom. -->
+  <defs>
+    <linearGradient id="inset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3E4092"/>
+      <stop offset="0.5" stop-color="#4D4F9E"/>
+      <stop offset="1" stop-color="#575AAE"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="484" height="484" rx="110" fill="url(#inset)"/>
+</svg>

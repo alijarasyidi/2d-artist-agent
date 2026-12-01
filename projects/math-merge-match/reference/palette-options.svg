@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 280" width="940" height="280" font-family="Arial, Helvetica, sans-serif">
+<rect width="940" height="280" fill="#FFFFFF"/>
+<text x="20" y="26" font-size="14" fill="#444">A · Night board (recommended)</text>
+<rect x="20" y="36" width="280" height="140" rx="12" fill="#14182B" stroke="#DDD"/>
+<rect x="40" y="56" width="68" height="68" rx="16" fill="#1F8F55"/>
+<rect x="40" y="56" width="68" height="64" rx="16" fill="#34C77B"/>
+<text x="49" y="76" font-size="14" fill="#14182B">+</text>
+<text x="74" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#14182B">3</text>
+<rect x="124" y="56" width="68" height="68" rx="16" fill="#C9971A"/>
+<rect x="124" y="56" width="68" height="64" rx="16" fill="#FFC93C"/>
+<text x="133" y="76" font-size="14" fill="#14182B">×</text>
+<text x="158" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#14182B">5</text>
+<rect x="208" y="56" width="68" height="68" rx="16" fill="#C93A4A"/>
+<rect x="208" y="56" width="68" height="64" rx="16" fill="#FF5C6C"/>
+<text x="217" y="76" font-size="14" fill="#14182B">−</text>
+<text x="242" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#14182B">7</text>
+<rect x="40" y="136" width="118" height="28" rx="14" fill="#8B93FF"/>
+<text x="99" y="155" font-size="14" font-weight="bold" text-anchor="middle" fill="#14182B">Target 67</text>
+<text x="20" y="198" font-size="12" fill="#555">Board #14182B</text>
+<text x="20" y="216" font-size="12" fill="#555">Add #34C77B · Multiply #FFC93C · Subtract #FF5C6C</text>
+<text x="20" y="234" font-size="12" fill="#555">Text #14182B · Target #8B93FF</text>
+<text x="320" y="26" font-size="14" fill="#444">B · Paper light</text>
+<rect x="320" y="36" width="280" height="140" rx="12" fill="#F4EFE6" stroke="#DDD"/>
+<rect x="340" y="56" width="68" height="68" rx="16" fill="#24996A"/>
+<rect x="340" y="56" width="68" height="64" rx="16" fill="#3CCB8A"/>
+<text x="349" y="76" font-size="14" fill="#1F2233">+</text>
+<text x="374" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#1F2233">3</text>
+<rect x="424" y="56" width="68" height="68" rx="16" fill="#CC9A14"/>
+<rect x="424" y="56" width="68" height="64" rx="16" fill="#FFCB3D"/>
+<text x="433" y="76" font-size="14" fill="#1F2233">×</text>
+<text x="458" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#1F2233">5</text>
+<rect x="508" y="56" width="68" height="68" rx="16" fill="#CC4655"/>
+<rect x="508" y="56" width="68" height="64" rx="16" fill="#FF6B7A"/>
+<text x="517" y="76" font-size="14" fill="#1F2233">−</text>
+<text x="542" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#1F2233">7</text>
+<rect x="340" y="136" width="118" height="28" rx="14" fill="#1F2233"/>
+<text x="399" y="155" font-size="14" font-weight="bold" text-anchor="middle" fill="#F4EFE6">Target 67</text>
+<text x="320" y="198" font-size="12" fill="#555">Board #F4EFE6</text>
+<text x="320" y="216" font-size="12" fill="#555">Add #3CCB8A · Multiply #FFCB3D · Subtract #FF6B7A</text>
+<text x="320" y="234" font-size="12" fill="#555">Text #1F2233 · Target #1F2233</text>
+<text x="620" y="26" font-size="14" fill="#444">C · Candy night</text>
+<rect x="620" y="36" width="280" height="140" rx="12" fill="#2A1B4D" stroke="#DDD"/>
+<rect x="640" y="56" width="68" height="68" rx="16" fill="#20B375"/>
+<rect x="640" y="56" width="68" height="64" rx="16" fill="#3EE6A0"/>
+<text x="649" y="76" font-size="14" fill="#2A1B4D">+</text>
+<text x="674" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#2A1B4D">3</text>
+<rect x="724" y="56" width="68" height="68" rx="16" fill="#CCA612"/>
+<rect x="724" y="56" width="68" height="64" rx="16" fill="#FFD93D"/>
+<text x="733" y="76" font-size="14" fill="#2A1B4D">×</text>
+<text x="758" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#2A1B4D">5</text>
+<rect x="808" y="56" width="68" height="68" rx="16" fill="#CC2B55"/>
+<rect x="808" y="56" width="68" height="64" rx="16" fill="#FF4D79"/>
+<text x="817" y="76" font-size="14" fill="#2A1B4D">−</text>
+<text x="842" y="99" font-size="28" font-weight="bold" text-anchor="middle" fill="#2A1B4D">7</text>
+<rect x="640" y="136" width="118" height="28" rx="14" fill="#FFFFFF"/>
+<text x="699" y="155" font-size="14" font-weight="bold" text-anchor="middle" fill="#2A1B4D">Target 67</text>
+<text x="620" y="198" font-size="12" fill="#555">Board #2A1B4D</text>
+<text x="620" y="216" font-size="12" fill="#555">Add #3EE6A0 · Multiply #FFD93D · Subtract #FF4D79</text>
+<text x="620" y="234" font-size="12" fill="#555">Text #2A1B4D · Target #FFFFFF</text>
+</svg>

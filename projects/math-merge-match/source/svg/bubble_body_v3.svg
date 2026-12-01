@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Equation bubble BODY V3 (9-slice master, comic outline, no tail).
+       Pair with bubble_tail_v3 so the engine can place/flip the tail at any edge.
+       9-slice borders at this export size: L/R=130, T=340, B=360. -->
+  <path d="M136 300 H888 A64 64 0 0 1 952 364 V636 A64 64 0 0 1 888 700 H136
+           A64 64 0 0 1 72 636 V364 A64 64 0 0 1 136 300 Z"
+        fill="#FFFFFF" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+  <rect x="112" y="340" width="800" height="320" rx="36" fill="none" stroke="#14182B" stroke-width="12"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Equation bubble BODY V4 (9-slice master, no tail), vertically centered on the canvas.
+       9-slice borders at this export size: L/R=120, T/B=176. -->
+  <path d="M128 187 H896 A40 40 0 0 1 936 227 V797 A40 40 0 0 1 896 837 H128
+           A40 40 0 0 1 88 797 V227 A40 40 0 0 1 128 187 Z"
+        fill="#F8F8F8" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+</svg>

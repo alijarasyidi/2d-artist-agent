@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Equation bubble FULL V4 - styled after chat-bubble-ref2.jpg: flat near-white fill,
+       single near-black outline (~3% width), small corner radius, hooked tail at bottom-LEFT.
+       Comic construction: the tail is a tapering sliver drawn BEHIND the body, so its base
+       merge is hidden behind the body's edge stroke and the tip stays a clean thin cusp. -->
+  <!-- tail (base tucks under the body edge stroke) -->
+  <path d="M310 750 C300 820 275 865 205 890 C210 850 220 800 240 750 Z"
+        fill="#F8F8F8" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M128 120 H896 A40 40 0 0 1 936 160 V730 A40 40 0 0 1 896 770 H128
+           A40 40 0 0 1 88 730 V160 A40 40 0 0 1 128 120 Z"
+        fill="#F8F8F8" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+</svg>

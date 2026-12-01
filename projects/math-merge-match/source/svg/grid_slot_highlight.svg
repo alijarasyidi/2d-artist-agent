@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Grid slot highlight: valid drop-target state. Tintable in engine (drawn near-white), glow included -->
+  <defs>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect x="26" y="26" width="460" height="460" rx="100" fill="#BFC6FF" opacity="0.55" filter="url(#blur)"/>
+  <rect x="14" y="14" width="484" height="484" rx="110" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="14" y="14" width="484" height="484" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="10"/>
+</svg>

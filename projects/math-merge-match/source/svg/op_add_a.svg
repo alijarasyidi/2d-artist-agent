@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Operation marker ADD, style A: navy badge + white plus. Matches tile text color for max contrast
+       on every tile tint. Corner badge for the tile, top-right placement in engine. -->
+  <rect x="32" y="32" width="448" height="448" rx="104" fill="#14182B"/>
+  <rect x="35" y="35" width="442" height="442" rx="101" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6"/>
+  <path d="M256 172 V340 M172 256 H340" stroke="#FFFFFF" stroke-width="86" stroke-linecap="round"/>
+</svg>

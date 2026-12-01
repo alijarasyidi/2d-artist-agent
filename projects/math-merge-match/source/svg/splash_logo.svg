@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640">
+  <!-- Splash logo v4 - matches the reference's measured proportions: all three words nearly
+       equal width (490/530/420), 6-12px line gaps, slight rightward drift (arc), heavy indigo
+       outlines on letters and outlined extrusion blocks, per-word scale-to-fit in Fredoka Bold. -->
+  <defs>
+    <linearGradient id="whiteWord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3EAFF"/>
+    </linearGradient>
+    <linearGradient id="mergeWord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF06B"/>
+      <stop offset="0.35" stop-color="#FEE44F"/>
+      <stop offset="0.8" stop-color="#F5A81E"/>
+      <stop offset="1" stop-color="#D97A0E"/>
+    </linearGradient>
+    <linearGradient id="chipGreen" gradientUnits="userSpaceOnUse" x1="0" y1="-70" x2="0" y2="70">
+      <stop offset="0" stop-color="#B2E33A"/>
+      <stop offset="1" stop-color="#5BC43A"/>
+    </linearGradient>
+    <linearGradient id="chipOrange" gradientUnits="userSpaceOnUse" x1="0" y1="-64" x2="0" y2="64">
+      <stop offset="0" stop-color="#F2AB15"/>
+      <stop offset="1" stop-color="#DE8A0B"/>
+    </linearGradient>
+    <linearGradient id="chipRed" gradientUnits="userSpaceOnUse" x1="0" y1="-40" x2="0" y2="40">
+      <stop offset="0" stop-color="#FA5C55"/>
+      <stop offset="1" stop-color="#E8453C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== wordmark: per-word scale-to-fit, extrusion block + main in each group ===== -->
+  <!-- ===== backing plate: ONE organic blob (widest at Merge), dark ring behind ===== -->
+  <path d="M600 62 C720 62 830 90 872 160 C905 240 907 330 890 420
+           C875 500 820 570 700 610 C640 630 560 630 500 610
+           C380 570 325 500 310 420 C293 330 295 240 328 160
+           C370 90 480 62 600 62 Z" fill="#1A2496"/>
+  <path d="M600 62 C720 62 830 90 872 160 C905 240 907 330 890 420
+           C875 500 820 570 700 610 C640 630 560 630 500 610
+           C380 570 325 500 310 420 C293 330 295 240 328 160
+           C370 90 480 62 600 62 Z"
+        transform="translate(600,346) scale(0.948,0.944) translate(-600,-346)" fill="#3D55D8"/>
+
+  <!-- ===== wordmark (outlined, on the plate; thick per-word extrusion lips) ===== -->
+  <g transform="translate(600,266) scale(2.076,2.054)">
+    <text x="0" y="14" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="#2A45C4">Math</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="url(#whiteWord)" stroke="#1A2496" stroke-width="16" stroke-linejoin="round" paint-order="stroke">Math</text>
+  </g>
+  <g transform="translate(600,432) scale(1.866,2.22)">
+    <text x="0" y="16" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="#2A45C4">Merge</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="url(#mergeWord)" stroke="#1A2496" stroke-width="18" stroke-linejoin="round" paint-order="stroke">Merge</text>
+  </g>
+  <g transform="translate(600,592) scale(1.469,1.514)">
+    <text x="0" y="14" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="#2A45C4">Match</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100"
+          fill="url(#whiteWord)" stroke="#1A2496" stroke-width="16" stroke-linejoin="round" paint-order="stroke">Match</text>
+  </g>
+
+  <!-- ===== chunky candy operator glyphs ===== -->
+  <g transform="translate(185,177)">
+    <path d="M0 -62 V62 M-62 0 H62" fill="none" stroke="#1A2496" stroke-width="88" stroke-linecap="round"/>
+    <path d="M0 -62 V62 M-62 0 H62" fill="none" stroke="url(#chipGreen)" stroke-width="66" stroke-linecap="round"/>
+    <rect x="-26" y="-58" width="52" height="24" rx="12" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+  <g transform="translate(1035,176)">
+    <path d="M-48 -48 L48 48 M48 -48 L-48 48" fill="none" stroke="#1A2496" stroke-width="80" stroke-linecap="round"/>
+    <path d="M-48 -48 L48 48 M48 -48 L-48 48" fill="none" stroke="url(#chipOrange)" stroke-width="60" stroke-linecap="round"/>
+    <circle cx="-14" cy="-28" r="14" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <g transform="translate(175,445) rotate(-20)">
+    <path d="M-88 0 H88" fill="none" stroke="#1A2496" stroke-width="90" stroke-linecap="round"/>
+    <path d="M-88 0 H88" fill="none" stroke="url(#chipRed)" stroke-width="68" stroke-linecap="round"/>
+    <rect x="-50" y="-32" width="70" height="24" rx="12" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+
+  <!-- ===== sparkles ===== -->
+  <path d="M1090 44 C1096 80 1108 92 1144 98 C1108 104 1096 116 1090 152 C1084 116 1072 104 1036 98 C1072 92 1084 80 1090 44 Z" fill="#FFFFFF"/>
+  <path d="M104 236 C109 266 120 277 150 282 C120 287 109 298 104 328 C99 298 88 287 58 282 C88 277 99 266 104 236 Z" fill="#BFE3FF"/>
+  <path d="M300 540 C305 570 316 581 346 586 C316 591 305 602 300 632 C295 602 284 591 254 586 C284 581 295 570 300 540 Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>

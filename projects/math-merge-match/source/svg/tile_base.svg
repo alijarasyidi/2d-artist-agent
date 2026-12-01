@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Number tile BASE (tintable, multiply-tint in engine). Grayscale only: white = full tint color,
+       gray = darker shade of the tint (bottom lip). Numbers are TMP text drawn by the engine on top. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E4E4"/>
+    </linearGradient>
+  </defs>
+  <!-- lip / thickness (reads as a darker shade of the tile tint) -->
+  <rect x="12" y="34" width="488" height="466" rx="112" fill="#8C8C8C"/>
+  <!-- body -->
+  <rect x="12" y="12" width="488" height="466" rx="112" fill="url(#body)"/>
+</svg>

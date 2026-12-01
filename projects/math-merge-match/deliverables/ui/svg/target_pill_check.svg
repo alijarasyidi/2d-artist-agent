@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Target pill COMPLETED overlay (untinted), centered on the canvas.
+       Unity positions it over the pill (e.g. left cap); sprite carries no offset. -->
+  <circle cx="256" cy="256" r="64" fill="#FFFFFF"/>
+  <path d="M224 258 L248 284 L290 226" fill="none" stroke="#14182B" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

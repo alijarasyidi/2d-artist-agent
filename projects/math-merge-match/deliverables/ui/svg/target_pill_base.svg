@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Target HUD pill BASE (tintable). Capsule centered on a 512 square so one sprite 9-slices to
+       any pill size; engine draws the target number as TMP text on top. Tint preview: #8B93FF. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E2E2E2"/>
+    </linearGradient>
+  </defs>
+  <!-- lip / thickness -->
+  <rect x="20" y="122" width="472" height="304" rx="104" fill="#8C8C8C"/>
+  <!-- body -->
+  <rect x="20" y="104" width="472" height="304" rx="104" fill="url(#body)"/>
+</svg>

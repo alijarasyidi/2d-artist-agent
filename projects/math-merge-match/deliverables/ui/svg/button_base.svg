@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- BUTTON BASE (tintable capsule). Engine multiply-tint per action:
+       green Next #5BBF3A, blue Retry/Home #3D8BEA, purple #8A4FD8, yellow #F6B93B,
+       disabled: tint #9AA3C7 at ~60% alpha. Pressed = scale ~0.95 + drop gloss (engine).
+       Labels are TMP, never baked. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E2E2E2"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="166" width="488" height="232" rx="116" fill="#8C8C8C"/>
+  <rect x="12" y="140" width="488" height="232" rx="116" fill="url(#body)"/>
+</svg>

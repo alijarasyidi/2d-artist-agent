@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- GLOW: soft radial white glow, tintable. Selected-tile halo (tint #FFC93C),
+       merge pop base, target-completion burst base. -->
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.47">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="256" cy="256" r="240" fill="url(#glow)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Operation marker ADD, style B: white mini-tile badge + navy plus (echoes the tile itself) -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E4E4"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="50" width="448" height="430" rx="104" fill="#8C8C8C"/>
+  <rect x="32" y="32" width="448" height="430" rx="104" fill="url(#body)"/>
+  <path d="M256 172 V340 M172 256 H340" stroke="#14182B" stroke-width="86" stroke-linecap="round"/>
+</svg>

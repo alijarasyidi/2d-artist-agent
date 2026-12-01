@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 280">
+  <!-- FAIL ribbon header: same construction as the win ribbon, purple per the style
+       sheet's Game Over treatment. Copy ("Try Again!") is TMP. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A6CE6"/>
+      <stop offset="1" stop-color="#7B4FD6"/>
+    </linearGradient>
+    <linearGradient id="foldL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A2C8E"/>
+      <stop offset="1" stop-color="#6E4CC0"/>
+    </linearGradient>
+    <linearGradient id="foldR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E4CC0"/>
+      <stop offset="1" stop-color="#4A2C8E"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 96 L150 78 L150 196 L52 218 L96 158 Z" fill="url(#foldL)" stroke="#5B37A8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M972 96 L874 78 L874 196 L972 218 L928 158 Z" fill="url(#foldR)" stroke="#5B37A8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M140 46 Q512 86 884 46 L884 178 Q512 218 140 178 Z"
+        fill="url(#band)" stroke="#5B37A8" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M140 46 L140 178 L164 152 L164 74 Z" fill="#5B37A8" opacity="0.65"/>
+  <path d="M884 46 L884 178 L860 152 L860 74 Z" fill="#5B37A8" opacity="0.65"/>
+</svg>

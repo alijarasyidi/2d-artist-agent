@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Equation bubble FULL V2: white bubble with a toony navy outline (tile-text color) instead of
+       the soft lip. Punchier read on the night board. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EBEBEB"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#06080F" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- white tail (base of the tail shape) -->
+    <path d="M448 690 H576 L512 812 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
+    <!-- navy outline layer: larger body + larger tail -->
+    <rect x="52" y="52" width="920" height="664" rx="104" fill="#14182B"/>
+    <path d="M448 706 H576 L512 826 Z" fill="#14182B" stroke="#14182B" stroke-width="26" stroke-linejoin="round"/>
+    <!-- white body sits inside the navy layer, leaving a ~20px outline -->
+    <rect x="76" y="76" width="872" height="616" rx="88" fill="url(#body)"/>
+    <!-- white tail core on top of the navy tail -->
+    <path d="M448 702 H576 L512 812 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  </g>
+  <rect x="128" y="96" width="768" height="260" rx="72" fill="url(#gloss)"/>
+</svg>
