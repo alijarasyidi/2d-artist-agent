@@ -74,3 +74,7 @@
   and left a seam at the tail join, so the SVG-built version shipped. Polish pass pays off on complex art (logos, glossy items), not simple
   shapes: for those, put the bevel/gloss/rim depth in the SVG itself. Tail merge: union of edge shapes then union of cream fills with the
   SAME userSpace gradient = no seam.
+- 2026-12-01 [mmm/app-icon] Icon = SVG tiles (Fredoka digit paths + drawn op glyphs) -> img2img 0.45 -> exports. Adaptive foreground: repaint tiles-only on
+  flat colour with --transparent (BiRefNet cut-out was clean on all seeds), then scale so the farthest opaque pixel is inside r=132 px of a 432 canvas
+  (66 dp safe circle). When a motif's corners make the circumscribed circle large, the motif shrinks to ~55% of the canvas: expected, not a bug.
+  Scaling bug to avoid: compute scale in the 432 space once; do not multiply by size/source twice.

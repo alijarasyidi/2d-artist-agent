@@ -15,7 +15,7 @@ Mirrors the Notion asset list (P0 art + UI scope). Status synced after each deli
 | 9 | Tutorial gesture cue | P0 | External | `tutorial_hand_512.png` | **Awaiting user-supplied image** (user sources the hand externally; I'll cut out, clean, fit + QA). Fallback: my v9 vector draft in `source/svg/tutorial_hand.svg` |
 | 9b | VFX sprites (merge pop / target burst / star sparkle) | P0 | SVG | `sparkle/dash/glow` pngs + svg | **Delivered** (white tintable) |
 | 10 | Splash logo + background | Later | SVG + ComfyUI polish | `splash_logo_v4.png` (transparent) + `splash_bg_base.png` + decor sprites `decor_glow/decor_sparkle/decor_tile.png` + svg | **Delivered, approved 2026-12-01** (1:1 of `reference/logo-ref.png`, arched words, SVG + img2img polish; older versions in `deliverables/ui/archived/`) |
-| 11 | App icon | P1 | — | Not started | — |
+| 11 | App icon | P1 | SVG + ComfyUI polish | `deliverables/app-icon/`: master 1024, `ios/` (no alpha), `play/` 512, `android/adaptive/` fg+bg 432, `android/legacy/` mipmaps, `mask_preview.png`, README | **Delivered, approved 2026-12-01** ("Stack" with +/×/− operator tiles behind a hero 7) |
 
 Hand-off spec: `deliverables/ui/README.md`. Review previews: `work/mock_board_preview.png`, `work/sheet_*.png`.
 Text spec (not artwork): tile numbers (TMP Fredoka), equation text in bubble, target values, level label, button copy.
