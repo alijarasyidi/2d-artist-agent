@@ -8,7 +8,7 @@ Approved by the user on Math Merge Match's splash logo (2026-12-01).
 Default for any non-tintable art that should look finished and "painted": logos and title treatments, key art,
 icons with a glossy look, badges, decorative UI, characters built from shapes, marketing art.
 
-Skip it for: tintable or 9-sliced UI primitives (they need a white base + separate gloss, and a repaint breaks
+Skip it for: translucent / additive VFX (glows, sparkles, ghost tiles: diffusion flattens alpha, so build depth in SVG with alpha-only shading), tintable or 9-sliced UI primitives (they need a white base + separate gloss, and a repaint breaks
 tinting), text specs, and anything that must be geometrically exact (grids, slots).
 
 ## Procedure

@@ -70,3 +70,7 @@
   misspells letters; seed 22 failed the cut-out; seed 21 gave a doubtful "e". Put depth (lit plate rim, 2-tone heavy outline)
   into the SVG first: diffusion can't invent structure. Word bend = warp glyph points with arch/tilt measured from the reference.
   Written up in knowledge/polish-pass.md.
+- 2026-12-01 [mmm/bubble] Equation bubble v2 (cream bevel per style sheet): img2img at denoise 0.4 on a simple bevelled shape added almost nothing
+  and left a seam at the tail join, so the SVG-built version shipped. Polish pass pays off on complex art (logos, glossy items), not simple
+  shapes: for those, put the bevel/gloss/rim depth in the SVG itself. Tail merge: union of edge shapes then union of cream fills with the
+  SAME userSpace gradient = no seam.

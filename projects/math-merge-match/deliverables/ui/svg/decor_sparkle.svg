@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- DECOR SPARKLE: existing four-point sparkle silhouette + layered glow. White, tintable. -->
+  <defs>
+    <filter id="b1" filterUnits="userSpaceOnUse" x="-100" y="-100" width="712" height="712"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-100" y="-100" width="712" height="712"><feGaussianBlur stdDeviation="8"/></filter>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.35" stop-color="#fff" stop-opacity="0.3"/>
+      <stop offset="0.7" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M256 96 C266 205 308 246 416 256 C308 266 266 307 256 416 C246 307 204 266 96 256 C204 246 246 205 256 96 Z"/>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="url(#halo)"/>
+  <use href="#star" fill="#fff" opacity="0.9" filter="url(#b1)" transform="translate(256,256) scale(1.18) translate(-256,-256)"/>
+  <use href="#star" fill="#fff" opacity="0.9" filter="url(#b2)"/>
+  <use href="#star" fill="#fff"/>
+  <circle cx="256" cy="256" r="26" fill="#fff"/>
+</svg>
